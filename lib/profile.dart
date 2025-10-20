@@ -17,19 +17,16 @@ class Profile extends StatelessWidget {
             // Header
             Expanded(flex: 1,child: Container(
               child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Container( width: 80, height:400, child: Image.asset("assets/images/Avatar.jpg", fit: BoxFit.fitHeight)),
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    mainAxisAlignment: MainAxisAlignment.spaceAround,
-                    children: [
+                    Expanded(child:
                     Container(
                       color: Colors.yellow,
                       alignment: AlignmentGeometry.center,
                       child: Text("Informacion de usuario"),
                     )
-                  ],)
-                  
+                    )
 
                 ],
               ),
@@ -40,11 +37,15 @@ class Profile extends StatelessWidget {
             Expanded(flex: 3,child: Container(
               child: Image.asset("assets/images/ImagenPrincipal.jpg", fit: BoxFit.fitHeight,)
             ),),
-            Expanded(flex: 1,child: Row(
+            Expanded(child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Container(child: text,)
+                Expanded(child: Container(alignment: AlignmentGeometry.center, child: Text("1"),color: Colors.redAccent)),
+                Expanded(child: Container(alignment: AlignmentGeometry.center, child: Text("2"),color: Colors.greenAccent)),
+                Expanded(child: Container(alignment: AlignmentGeometry.center, child: Text("3"),color: Colors.purpleAccent)),
               ],
-            ),)
+            ),
+            )
           ],
         )
       ),
