@@ -37,6 +37,7 @@ class Profile extends StatelessWidget {
             Expanded(flex: 3,child: Container(
               child: Image.asset("assets/images/ImagenPrincipal.jpg", fit: BoxFit.fitHeight,)
             ),),
+
             Expanded(child: Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
