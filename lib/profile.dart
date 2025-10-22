@@ -17,11 +17,12 @@ class Profile extends StatelessWidget {
             // Header
             Expanded(flex: 1,child: Container(
               child: Row(
+
                 children: [
                   Container( width: 80, height:400, child: Image.asset("assets/images/Avatar.jpg", fit: BoxFit.fitHeight)),
                   Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
                     mainAxisAlignment: MainAxisAlignment.spaceAround,
+                    mainAxisSize: MainAxisSize.max,
                     children: [
                     Container(
                       color: Colors.yellow,
@@ -41,8 +42,11 @@ class Profile extends StatelessWidget {
               child: Image.asset("assets/images/ImagenPrincipal.jpg", fit: BoxFit.fitHeight,)
             ),),
             Expanded(flex: 1,child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                Container(child: text,)
+                Container(child:Expanded(child: Container(color: Colors.greenAccent , child: Text("Contenedo 1"),))),
+                Container(child:Expanded(child: Container(color: Colors.redAccent , child: Text("Contenedo 2"),))),
+                Container(child:Expanded(child: Container(color: Colors.yellowAccent , child: Text("Contenedo 3"),))),
               ],
             ),)
           ],
