@@ -33,8 +33,7 @@ class TarjetaAnalitica extends StatelessWidget {
                   Column(children: [
                     SizedBox(height: 150, width: 200, child: Container(color: Colors.blueAccent,),),
                     SizedBox(height: 12,child: Container(color: Colors.white,),),
-                    SizedBox(height: 15
-                      0, width: 200, child: Container(color: Colors.blue[100],),),
+                    SizedBox(height: 150, width: 200, child: Container(color: Colors.blue[100],),),
 
                   ],),
                   SizedBox(width: 12, child: Container(color: Colors.white,),),
